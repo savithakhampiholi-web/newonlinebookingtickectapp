@@ -1,0 +1,26 @@
+# Dependencies and builds
+node_modules/
+onlinebookingticketapp/target/
+ticketbookingappin-online/dist/
+logs/
+.m2/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# Env files
+.env
+*.env
+
+# Others
+npm-debug.log*
